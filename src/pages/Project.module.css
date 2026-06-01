@@ -1,0 +1,85 @@
+.loader {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: block;
+  margin:15px auto;
+  position: absolute;
+  top:50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background: #FFF;
+  box-shadow: -24px 0 #FFF, 24px 0 #FFF;
+  box-sizing: border-box;
+  animation: shadowPulse 2s linear infinite;
+}
+.card-continer{
+  width: 100%;
+  padding:3.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.card{
+  border: 2px double silver;
+  border-radius: 20px;
+  width: 80%;
+  padding: 1rem;
+}
+
+.btn-continer{
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.btn{
+  background-color: transparent;
+  border: 2px solid silver;
+  color: var(--primary-text-color);
+  padding: 7px 15px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  &:hover{
+    border: 1.9px solid rgba(192, 192, 192, 0.954);
+    color: rgba(192, 192, 192, 0.915);
+  }
+}
+.search-continer{
+  width: 85%;
+  display: flex;
+  justify-content: end;
+  gap: 50px;
+}
+.search{
+ border: none;
+ padding: 8px 15px;
+ border-radius: 8px;
+ background-color: var(--search-bg-color);
+ font-size: small;
+ font-weight: bold;
+ text-align: left;
+ color: var(--primary-text-color);
+}
+.search:focus{
+ outline-color: rgb(174, 173, 173);
+ background-color: var(--search-bg-color);
+ color: var(--primary-text-color);
+}
+@keyframes shadowPulse {
+  33% {
+    background: #FFF;
+    box-shadow: -24px 0 #FF3D00, 24px 0 #FFF;
+  }
+  66% {
+    background: #FF3D00;
+    box-shadow: -24px 0 #FFF, 24px 0 #FFF;
+  }
+  100% {
+    background: #FFF;
+    box-shadow: -24px 0 #FFF, 24px 0 #FF3D00;
+  }
+}

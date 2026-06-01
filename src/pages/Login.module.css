@@ -1,0 +1,50 @@
+.continer{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 20rem;
+    height: 20rem;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 2px solid rgb(174, 173, 173);
+}
+.addProject-continer{
+    margin-top: 3rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 20rem;
+    height: 26.5rem;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 2px solid rgb(174, 173, 173);
+}
+.heading{
+    text-align: center;
+    color: #888888;
+}
+.form-continer{
+    display: flex;
+    flex-direction: column ;
+    justify-content: center;
+    padding: 1.3rem;
+}
+.input {
+ border: none;
+ padding: 15px;
+ border-radius: 10px;
+ background-color: var(--search-bg-color);
+ font-size: small;
+ font-weight: bold;
+ text-align: left;
+ color: var(--primary-text-color);
+}
+
+.input:focus {
+ outline-color: rgb(174, 173, 173);
+ background-color: var(--search-bg-color);
+ color: var(--primary-text-color);
+}
+
