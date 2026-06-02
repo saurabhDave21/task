@@ -38,6 +38,7 @@ const Login = () => {
       message: "Unauthorized Login"
     });
   }
+  localStorage.setItem("isLogin", JSON.stringify(isLogin));
 }, [isLogin, setError]);
   return (
     <div className={styles.continer}>

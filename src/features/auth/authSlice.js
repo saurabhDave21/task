@@ -1,6 +1,4 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { useContext } from "react";
-import { userDataContext } from "../../context/userContext";
 const initialState = {
   users: [],
   isLogin:null
