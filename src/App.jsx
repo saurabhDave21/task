@@ -11,7 +11,7 @@ import AddProject from './pages/AddProject'
 import EditProject from './pages/EditProject'
 import ErrorPage from './pages/ErrorPage'
 import './index.css'
-
+import UserVailditae from './validation/UserVailditae'
 const router = createBrowserRouter([
   {
     path:"/",
@@ -27,23 +27,23 @@ const router = createBrowserRouter([
       },
       {
         path:"/dashborad",
-        element:<Dashborad/>
+        element:(<UserVailditae><Dashborad/></UserVailditae>)
       },
       {
         path:"/project",
-        element:<Project/>
+        element:(<UserVailditae><Project/></UserVailditae>)
       },
       {
         path:"/project/:id",
-        element:<ProjectDetail/>
+        element:(<UserVailditae><ProjectDetail/></UserVailditae>)
       },
       {
         path:"/createproject",
-        element:<AddProject/>
+        element:(<UserVailditae><AddProject/></UserVailditae>)
       },
       {
         path:"/editProject/:id",
-        element:<EditProject/>
+        element:(<UserVailditae><EditProject/></UserVailditae>)
       },
       {
         path:"*",
