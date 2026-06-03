@@ -5,7 +5,7 @@ import styles from "./Project.module.css"
 import { NavLink } from 'react-router-dom'
 import { deleteProject } from '../features/projects/projectapi'
 import "../index.css"
-import { userDataContext } from '../context/userContext'
+import { userDataContext } from '../context/UserContext'
 
 
 const Project = () => {

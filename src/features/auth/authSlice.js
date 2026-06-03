@@ -1,7 +1,7 @@
 import { createSlice } from "@reduxjs/toolkit";
 const initialState = {
   users: [],
-  isLogin:null
+  isLogin: localStorage.getItem("isLogin") ? JSON.parse(localStorage.getItem("isLogin")) : null,
 };
 const userReducer = createSlice({
   name: "users",
@@ -18,7 +18,8 @@ const userReducer = createSlice({
        );
     },
     logout(state,action){
-        state.isLogin=null
+        state.isLogin = null;
+        localStorage.setItem("isLogin", JSON.stringify(null));
     }
   },
 });
